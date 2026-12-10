@@ -18,4 +18,13 @@ class BucketList
         $result = $this->db->query($sql);
         return $result->fetch_all(MYSQLI_ASSOC);
     }
+        public function addItem(string $name, string $description, int $priority): void
+    {
+        $sql = 'INSERT INTO bucket_items (name, description, priority)
+                VALUES (?, ?, ?)';
+
+        $statement = $this->db->prepare($sql);
+        $statement->bind_param('ssi', $name, $description, $priority);
+        $statement->execute();
+    }
 }
