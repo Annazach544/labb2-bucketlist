@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Strona-1" id="AxAiIslM0z_OBoXSrxAf">
+    <mxGraphModel dx="774" dy="497" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lHbLJFosSSq37RC2nbuI-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code data-language=&quot;plaintext&quot;&gt;bucket_items&lt;br/&gt;&lt;br/&gt;PK id: INT UNSIGNED&lt;br/&gt;name: VARCHAR(100)&lt;br/&gt;description: TEXT&lt;br/&gt;priority: TINYINT UNSIGNED&lt;br/&gt;created_at: DATETIME&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="360" x="200" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
