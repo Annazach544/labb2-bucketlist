@@ -54,9 +54,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Lägg till mål</title>
 </head>
 <body>
+    <?php require __DIR__ . '/menu.php'; ?>
     <main>
         <h1>Lägg till mål</h1>
-        <p><a href="bucketlist.php">Till min bucketlist</a></p>
 
         <?php if ($errors !== []): ?>
             <ul>

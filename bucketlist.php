@@ -42,6 +42,7 @@ try {
     <title>Min bucketlist</title>
 </head>
 <body>
+    <?php require __DIR__ . '/menu.php'; ?>
     <main>
         <h1>Min bucketlist</h1>
 
