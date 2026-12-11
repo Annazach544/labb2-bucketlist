@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($name === '') {
         $errors[] = 'Skriv ett namn på målet.';
-    } elseif (mb_strlen($name, 'UTF-8') > 100) {
+    } elseif (preg_match('/\A.{0,100}\z/us', $name) !== 1) {
         $errors[] = 'Namnet får innehålla högst 100 tecken.';
     }
 
