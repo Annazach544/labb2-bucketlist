@@ -40,10 +40,11 @@ try {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Min bucketlist</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <?php require __DIR__ . '/menu.php'; ?>
-    <main>
+    <main class="goal-list">
         <h1>Min bucketlist</h1>
 
         <?php if ($errorMessage !== ''): ?>
@@ -59,7 +60,7 @@ try {
                     <p>Tillagt <?= htmlspecialchars($item['created_at']) ?></p>
                     <form method="post">
                     <input type="hidden" name="id" value="<?= (int) $item['id'] ?>">
-                    <button type="submit">Ta bort</button>
+                    <button type="submit" class="delete-button">Ta bort</button>
                     </form>
                 </article>
             <?php endforeach; ?>

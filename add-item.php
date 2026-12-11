@@ -52,6 +52,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Lägg till mål</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <?php require __DIR__ . '/menu.php'; ?>
@@ -66,7 +67,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </ul>
         <?php endif; ?>
 
-        <form method="post">
+        <form method="post" class="goal-form">
             <p>
                 <label for="name">Namn på målet</label><br>
                 <input type="text" id="name" name="name" maxlength="100"
