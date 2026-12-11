@@ -1,0 +1,25 @@
+<mxfile host="65bd71144e">
+    <diagram id="K9qcUTAJanE5C6XVO7KZ" name="Page-1">
+        <mxGraphModel dx="73" dy="47" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="yFmo2J1gp1UbyYebuhek-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="Bucketlist" vertex="1">
+                    <mxGeometry height="190" width="330" x="260" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="yFmo2J1gp1UbyYebuhek-2" parent="yFmo2J1gp1UbyYebuhek-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="- db: mysqli" vertex="1">
+                    <mxGeometry height="25" width="330" y="29" as="geometry"/>
+                </mxCell>
+                <mxCell id="yFmo2J1gp1UbyYebuhek-3" parent="yFmo2J1gp1UbyYebuhek-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ __construct(db: mysqli)&lt;div&gt;+ getItems(): array&lt;/div&gt;&lt;div&gt;+ addItem(name: string, description: string, priority: int): void&lt;/div&gt;&lt;div&gt;+ deleteItem(id: int): void&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="136" width="330" y="54" as="geometry"/>
+                </mxCell>
+                <mxCell id="yFmo2J1gp1UbyYebuhek-4" edge="1" parent="yFmo2J1gp1UbyYebuhek-1" source="yFmo2J1gp1UbyYebuhek-3" style="endArrow=none;html=1;entryX=-0.001;entryY=0.068;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.063;exitDx=0;exitDy=0;exitPerimeter=0;" target="yFmo2J1gp1UbyYebuhek-3" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="140" y="130" as="sourcePoint"/>
+                        <mxPoint x="190" y="80" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
