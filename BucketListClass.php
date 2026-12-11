@@ -11,7 +11,7 @@ class BucketList
 
     public function getItems(): array
     {
-        $sql = 'SELECT name, description, priority, created_at
+        $sql = 'SELECT id, name, description, priority, created_at
                 FROM bucket_items
                 ORDER BY priority ASC, created_at DESC, id DESC';
 
@@ -25,6 +25,12 @@ class BucketList
 
         $statement = $this->db->prepare($sql);
         $statement->bind_param('ssi', $name, $description, $priority);
+        $statement->execute();
+    }
+        public function deleteItem(int $id): void
+    {
+        $statement = $this->db->prepare('DELETE FROM bucket_items WHERE id = ?');
+        $statement->bind_param('i', $id);
         $statement->execute();
     }
 }

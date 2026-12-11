@@ -13,10 +13,25 @@ try {
     $db->set_charset('utf8mb4');
 
     $bucketList = new BucketList($db);
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $id = filter_input(INPUT_POST, 'id', FILTER_VALIDATE_INT, [
+            'options' => ['min_range' => 1],
+        ]);
+
+        if ($id === false || $id === null) {
+            http_response_code(400);
+            $errorMessage = 'Det gick inte att identifiera målet.';
+        } else {
+            $bucketList->deleteItem($id);
+            header('Location: bucketlist.php', true, 303);
+            exit;
+        }
+    }
+
     $items = $bucketList->getItems();
 } catch (mysqli_sql_exception $error) {
     http_response_code(500);
-    $errorMessage = 'Det gick inte att läsa målen från databasen.';
+    $errorMessage = 'Det gick inte att slutföra åtgärden.';
 }
 ?>
 <!DOCTYPE html>
@@ -41,6 +56,10 @@ try {
                     <p><?= htmlspecialchars($item['description']) ?></p>
                     <p>Prioritet <?= (int) $item['priority'] ?></p>
                     <p>Tillagt <?= htmlspecialchars($item['created_at']) ?></p>
+                    <form method="post">
+                    <input type="hidden" name="id" value="<?= (int) $item['id'] ?>">
+                    <button type="submit">Ta bort</button>
+                    </form>
                 </article>
             <?php endforeach; ?>
         <?php endif; ?>
